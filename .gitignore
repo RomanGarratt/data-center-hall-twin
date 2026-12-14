@@ -1,0 +1,4 @@
+out/
+run.log
+*.blend1
+__pycache__/
